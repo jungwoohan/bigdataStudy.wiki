@@ -1,3 +1,5 @@
 __TOC__
-==CentOS 사용 관련 팁 링크==
+==Wiki 사용법 관련 ==
+미디어 위키 명령어 검색 사이트 - [링크](https://zetawiki.com/wiki/)
+==CentOS 사용 관련 팁==
 CentOs에서 내부 포트 포워딩 방법 - [링크](https://blog.asamaru.net/2016/03/18/iptables-port-forwarding/)
