@@ -9,6 +9,10 @@ __TOC__
 * Xming 설치 - [다운로드](http://www.straightrunning.com/)
 * X11 라이브러리 설치
 ** # yum install xorg-x11-xauth
-:그 제목의 문서가 없으면... 그 제목이 빨간색 링크로 뜨는데 그것을 클릭하여 작성 가능
-:그 제목의 문서가 있으면... [편집하기]를 클릭하여 내용을 추가하거나 수정 가능
+* firefox Install
+** # yum install firefox
+* putty X11 forwarding 설정
+** 설정의 connection -> SSH -> X11  의 "enable X11 forwarding" 체크 
+* 실행방법
+** xming 실행 -> putty 접속 -> firefox & 실행. 
 |}
