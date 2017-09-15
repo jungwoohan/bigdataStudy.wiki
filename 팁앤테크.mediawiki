@@ -2,4 +2,13 @@ __TOC__
 ==Wiki 사용법 관련 ==
 미디어 위키 명령어 검색 사이트 - [링크](https://zetawiki.com/wiki/)
 ==CentOS 사용 관련 팁==
-CentOs에서 내부 포트 포워딩 방법 - [링크](https://blog.asamaru.net/2016/03/18/iptables-port-forwarding/)
+*CentOs에서 내부 포트 포워딩 방법 - [링크](https://blog.asamaru.net/2016/03/18/iptables-port-forwarding/)
+*CentOS 원격 GUI 사용 방법
+{| width="100%" class='wikitable'
+| 
+* Xming 설치 - [다운로드](http://www.straightrunning.com/)
+* X11 라이브러리 설치
+** # yum install xorg-x11-xauth
+:그 제목의 문서가 없으면... 그 제목이 빨간색 링크로 뜨는데 그것을 클릭하여 작성 가능
+:그 제목의 문서가 있으면... [편집하기]를 클릭하여 내용을 추가하거나 수정 가능
+|}
