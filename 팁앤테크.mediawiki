@@ -16,3 +16,6 @@ __TOC__
 * 실행방법
 ** xming 실행 -> putty 접속 -> firefox & 실행. 
 |}
+
+== Spring Boot Batch ==
+http://jinhokwon.tistory.com/35
